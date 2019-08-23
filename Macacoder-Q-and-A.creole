@@ -1,0 +1,2 @@
+Welcome to the Macacoder wiki!
+Coder019 is working on Macacoder. When is the public release? Less than 3 months. Is there gonna be security? Yes, obfuscation, close-source (for a while) and more. We will answer more questions at launch.
